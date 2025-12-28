@@ -1,0 +1,16 @@
+{
+  "name": "cat",
+  "version": "1.0.0",
+  "description": "cat cli",
+  "license": "ISC",
+  "author": "jake faard",
+  "type": "commonjs",
+  "main": "cat.ts",
+  "scripts": {
+    "test": "./cat a b c"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
+  }
+}
